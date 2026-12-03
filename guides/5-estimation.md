@@ -21,6 +21,8 @@ This topic deserves a little more time: confidence and correlations are often ha
 
 **Targeted SLAM reading if needed, about 5–8 min:** Dellaert & Hutchinson, [SLAM, §6.4](https://www.roboticsbook.org/S64_driving_perception.html). Read the introduction and **§6.4.3 PoseSLAM**; find **§6.4.8 Using GTSAM to optimize** and read only its prose explaining loop closure; finish with the opening of **§6.4.9 SLAM with Landmarks**. Skip code, ICP and factor-graph derivations. This is a graph-based illustration, not an invariant-EKF explanation. Reading time is an estimate.
 
+**Optional application reading:** [BotsTest navigation, mapping, and localization](https://botstest.com/roadmaps/build/navigation-mapping-localization/) is an independent project guide. Read its navigation-chain and route-evaluation sections to connect localization checks to behaviour on repeated routes.
+
 **30-minute version:** Read the main reading’s intuition and examples, review the key ideas below, and try 4–6 relevant practice questions. Use one targeted video only if a concept remains unclear.
 
 ## Key ideas
